@@ -1,2 +1,68 @@
-# python-nilo-ney-4ed
-Exercícios do livro Introdução à Programação com Python, de Nilo Ney Coutinho Menezes (4ª edição).
+# Exercícios — Introdução à Programação com Python
+
+![Python](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)
+![Livro](https://img.shields.io/badge/Livro-Nilo%20Ney%204ª%20ed.-orange)
+![Capítulos concluídos](https://img.shields.io/badge/Capítulos%20concluídos-2%20de%2013-green)
+
+Minhas resoluções dos exercícios do livro **Introdução à Programação com Python**, feitas durante meus estudos.
+
+## Sobre o livro
+
+| | |
+|---|---|
+| **Título** | Introdução à Programação com Python |
+| **Autor** | Nilo Ney Coutinho Menezes |
+| **Edição** | 4ª |
+| **Editora** | [Novatec](https://novatec.com.br) |
+| **Ano** | 2024 |
+| **Páginas** | 552 |
+| **ISBN** | 978-85-7522-886-9 |
+
+## Progresso
+
+| Capítulo | Tema | Exercícios | Status |
+|---|---|---|---|
+| 1 | Motivação | — | 📖 Leitura |
+| 2 | [Preparando o ambiente](capitulo-02) | 2.1 a 2.7 | ✅ Concluído |
+| 3 | [Variáveis e entrada de dados](capitulo-03) | 3.1 a 3.13 | ✅ Concluído |
+| 4 | Condições | — | ⏳ Próximo |
+| 5 | Repetições | — | ⬜ |
+| 6 | Listas, dicionários, tuplas e conjuntos | — | ⬜ |
+| 7 | Trabalhando com strings | — | ⬜ |
+| 8 | Funções | — | ⬜ |
+| 9 | Arquivos | — | ⬜ |
+| 10 | Classes e objetos | — | ⬜ |
+| 11 | Banco de dados | — | ⬜ |
+| 12 | Padrões | — | ⬜ |
+| 13 | Interface gráfica | — | ⬜ |
+| 14 | Próximos passos | — | 📖 Leitura |
+
+Legenda: ✅ concluído · ⏳ em andamento · ⬜ não iniciado · 📖 capítulo só de leitura
+
+## Organização
+
+```
+exercicios-python-nilo-ney/
+├── capitulo-02/
+│   ├── exercicio2.1.py
+│   └── ...
+├── capitulo-03/
+│   ├── exemplo-pag93.py
+│   ├── exercicio3.1.py
+│   └── ...
+└── README.md
+```
+
+- Uma pasta por capítulo (`capitulo-02`, `capitulo-03`, ...)
+- Um arquivo por exercício (`exercicioX.Y.py`)
+- Exemplos do livro: `exemplo-pagXX.py`
+
+## Como executar
+
+```bash
+python3 capitulo-02/exercicio2.1.py
+```
+
+## Sobre
+
+Este repositório faz parte dos meus estudos de Python, junto com o CS50x (Harvard) e cursos de IA aplicada.
