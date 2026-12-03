@@ -30,7 +30,7 @@ Minhas resoluções dos exercícios do livro **Introdução à Programação com
 | 1 | Motivação | — | 📖 Leitura |
 | 2 | [Preparando o ambiente](capitulo-02) | 2.1 a 2.7 | ✅ Concluído |
 | 3 | [Variáveis e entrada de dados](capitulo-03) | 3.1 a 3.13 | ✅ Concluído |
-| 4 | Condições | — | ⏳ Próximo |
+| 4 | Condições | — | ⏳ em andamento |
 | 5 | Repetições | — | ⬜ |
 | 6 | Listas, dicionários, tuplas e conjuntos | — | ⬜ |
 | 7 | Trabalhando com strings | — | ⬜ |
