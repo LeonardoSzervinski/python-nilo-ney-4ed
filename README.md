@@ -1,5 +1,9 @@
 # Exercícios — Introdução à Programação com Python
 
+<p align="center">
+  <img src="assets/capa.png" alt="Capa do livro Introdução à Programação com Python" width="220">
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)
 ![Livro](https://img.shields.io/badge/Livro-Nilo%20Ney%204ª%20ed.-orange)
 ![Capítulos concluídos](https://img.shields.io/badge/Capítulos%20concluídos-2%20de%2013-green)
@@ -17,6 +21,7 @@ Minhas resoluções dos exercícios do livro **Introdução à Programação com
 | **Ano** | 2024 |
 | **Páginas** | 552 |
 | **ISBN** | 978-85-7522-886-9 |
+| **Resoluções do autor** | [python.nilo.pro.br/exercicios4](https://python.nilo.pro.br/exercicios4/) |
 
 ## Progresso
 
@@ -41,17 +46,17 @@ Legenda: ✅ concluído · ⏳ em andamento · ⬜ não iniciado · 📖 capítu
 
 ## Organização
 
-```
-exercicios-python-nilo-ney/
-├── capitulo-02/
-│   ├── exercicio2.1.py
-│   └── ...
-├── capitulo-03/
-│   ├── exemplo-pag93.py
-│   ├── exercicio3.1.py
-│   └── ...
-└── README.md
-```
+    python-nilo-ney-4ed/
+    ├── assets/
+    │   └── capa.png
+    ├── capitulo-02/
+    │   ├── exercicio2.1.py
+    │   └── ...
+    ├── capitulo-03/
+    │   ├── exemplo-pag93.py
+    │   ├── exercicio3.1.py
+    │   └── ...
+    └── README.md
 
 - Uma pasta por capítulo (`capitulo-02`, `capitulo-03`, ...)
 - Um arquivo por exercício (`exercicioX.Y.py`)
@@ -59,10 +64,4 @@ exercicios-python-nilo-ney/
 
 ## Como executar
 
-```bash
-python3 capitulo-02/exercicio2.1.py
-```
-
-## Sobre
-
-Este repositório faz parte dos meus estudos de Python, junto com o CS50x (Harvard) e cursos de IA aplicada.
+    python3 capitulo-02/exercicio2.1.py
