@@ -7,7 +7,6 @@ MINUTOS_POR_DIA = 1440
 
 cigarros_fumados_por_dia = int(input("Cigarros fumado(s): "))
 anos_fumando = int(input("Ano(s) fumando: "))
-minutos_para_dia = PERDE_10_MIN_VIDA * MINUTOS_POR_DIA
 
 perdi_dias_de_vida = cigarros_fumados_por_dia * (anos_fumando * 365) * PERDE_10_MIN_VIDA / MINUTOS_POR_DIA
 
