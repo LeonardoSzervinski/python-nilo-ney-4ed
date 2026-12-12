@@ -6,7 +6,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)
 ![Livro](https://img.shields.io/badge/Livro-Nilo%20Ney%204ª%20ed.-orange)
-![Capítulos concluídos](https://img.shields.io/badge/Capítulos%20concluídos-2%20de%2013-green)
+![Capítulos concluídos](https://img.shields.io/badge/Capítulos%20concluídos-4%20de%2013-green)
 
 Minhas resoluções dos exercícios do livro **Introdução à Programação com Python**, feitas durante meus estudos.
 
